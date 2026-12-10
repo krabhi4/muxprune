@@ -12,7 +12,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w -X main.version=${VERSION}" \
     -o /muxprune ./cmd/muxprune
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ffmpeg=8.1.3-r0 mkvtoolnix=99.0-r1 tzdata=2026f-r0 su-exec=0.3-r0
 COPY --from=build /muxprune /usr/local/bin/muxprune
 COPY entrypoint.sh /entrypoint.sh
