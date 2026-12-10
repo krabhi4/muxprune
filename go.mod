@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	github.com/fsnotify/fsnotify v1.10.1
-	golang.org/x/sys v0.50.0
-	modernc.org/sqlite v1.63.0
+	golang.org/x/sys v0.51.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
